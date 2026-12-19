@@ -5,5 +5,5 @@ the current version without creating a circular import with the CLI entrypoint.
 """
 
 APP_NAME = "Scaffoldr"
-VERSION = "1.3.3"
+VERSION = "1.3.5"
 GITHUB_REPO = "gowdhamp/scaffoldr"
